@@ -1,3 +1,8 @@
+<p>Menu Login</p>
+<img width="453" height="420" alt="image" src="https://github.com/user-attachments/assets/cf43dc0e-d0ef-4ba4-9ee7-a53443a4014d" />
+<p>Menu Utama</p>
+<img width="1356" height="579" alt="image" src="https://github.com/user-attachments/assets/03393e5b-224b-4609-b3b9-634c271af3da" />
+
 # Nongky Caffe POS
 
 - `database/schema.sql` – struktur MariaDB/MySQL
